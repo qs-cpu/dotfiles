@@ -1,5 +1,5 @@
 ---
-name: skills
+name: shuozhongwen
 description: The first thing you should do when you create a new project
 license: MIT
 compatibility: opencode
